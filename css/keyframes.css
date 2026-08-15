@@ -1,0 +1,9 @@
+@keyframes line {
+    0% {
+        background-color: var(--main-color);
+    }
+
+    100% {
+        background-color: #acacac;
+    }
+}
