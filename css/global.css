@@ -1,32 +1,43 @@
 :root {
-    --main-color: #e31e1e;
+  --main-color: #e31e1e;
 }
 
 * {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
+}
+
+body:not(:has(#Change:checked)) .theam,
+body:has(#Change:checked) #Services .content .box .item .images img{
+  display: none;
+}
+
+body:has(#Change:checked) .theam img {
+  width: 35%;
+  display: block;
+  margin: auto;
 }
 
 body:has(#Change:checked) {
-    --main-color: #2522ce;
+  --main-color: #2522ce;
 }
 
 body {
-    font-family: "Sora", sans-serif;
+  font-family: "Sora", sans-serif;
 }
 
 section {
-    background-image: url(../gym-plus_images/counters_bg-0e82c15b.png);
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-attachment: fixed;
-    padding-block: 40px;
+  background-image: url(../gym-plus_images/counters_bg-0e82c15b.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  padding-block: 40px;
 }
 
 h1,
@@ -35,130 +46,126 @@ h3,
 h4,
 h5,
 h6 {
-    font-family: "Roboto", sans-serif;
+  font-family: "Roboto", sans-serif;
 }
 
 header input {
-    display: none;
+  display: none;
 }
 
 .container {
-    width: 85%;
-    margin: auto;
+  width: 85%;
+  margin: auto;
 }
 
 button {
-    border: 2px solid var(--main-color);
-    border-radius: 5px;
-    background-color: transparent;
-    cursor: pointer;
+  border: 2px solid var(--main-color);
+  border-radius: 5px;
+  background-color: transparent;
+  cursor: pointer;
 }
 
 button.s-btn {
-    padding: 15px 20px 12px;
-    font-size: clamp(12px, 5vw, 18px);
-    font-weight: 700;
-    position: relative;
-    transition-duration: 1s;
-    overflow: hidden;
+  padding: 15px 20px 12px;
+  font-size: clamp(12px, 5vw, 18px);
+  font-weight: 700;
+  position: relative;
+  transition-duration: 1s;
+  overflow: hidden;
 }
 
 button.s-btn::before,
 button.s-btn::after {
-    content: "";
-    width: 100%;
-    height: 100%;
-    background-color: var(--main-color);
-    position: absolute;
-    transition-property: top, left;
-    transition-duration: .5s, 1s;
-    transition-delay: 1s, 0s;
-    transition-timing-function: linear;
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: var(--main-color);
+  position: absolute;
+  transition-property: top, left;
+  transition-duration: 0.5s, 1s;
+  transition-delay: 1s, 0s;
+  transition-timing-function: linear;
 }
 
 button.s-btn::before {
-    top: -75%;
-    left: 100%;
+  top: -75%;
+  left: 100%;
 }
 
 button.s-btn::after {
-    top: 75%;
-    left: -100%;
+  top: 75%;
+  left: -100%;
 }
 
 button.s-btn:hover::before,
 button.s-btn:hover::after {
-    transition-property: top, left;
-    transition-duration: .5s, 1s;
-    left: 0;
+  transition-property: top, left;
+  transition-duration: 0.5s, 1s;
+  left: 0;
 }
 
 button.s-btn:hover::before {
-    top: -50%;
+  top: -50%;
 }
 
 button.s-btn:hover::after {
-    top: 50%;
+  top: 50%;
 }
 
 button.s-btn:not(:hover)::before,
 button.s-btn:not(:hover)::after {
-    transition-property: top, left;
-    transition-duration: .5s, 1s;
-    transition-delay: 0s, .5s;
+  transition-property: top, left;
+  transition-duration: 0.5s, 1s;
+  transition-delay: 0s, 0.5s;
 }
 
 button.s-btn span {
-    position: relative;
-    z-index: 1;
-    transition-duration: .5s;
-    color: var(--main-color);
+  position: relative;
+  z-index: 1;
+  transition-duration: 0.5s;
+  color: var(--main-color);
 }
 
 button.s-btn:hover span {
-    transition-delay: 1s;
-    color: #fff;
+  transition-delay: 1s;
+  color: #fff;
 }
 
 .title {
-    width: 40%;
+  width: 40%;
 }
 
 .title h5 {
-    text-transform: uppercase;
-    font-size: clamp(14px, 5vw, 20px);
-    margin-bottom: 10px;
+  text-transform: uppercase;
+  font-size: clamp(14px, 5vw, 20px);
+  margin-bottom: 10px;
 }
 
 .title h2 {
-    text-transform: uppercase;
-    font-size: clamp(16px, 5vw, 60px);
+  text-transform: uppercase;
+  font-size: clamp(16px, 5vw, 60px);
 }
 
 .title h5,
 .title h2 span.text {
-    color: var(--main-color);
+  color: var(--main-color);
 }
 
 .title span.line {
-    width: 100px;
-    height: 5px;
-    border-radius: 10px;
-    display: block;
-    background-color: var(--main-color);
-    animation-name: line;
-    animation-timing-function: linear;
-    animation-duration: 2s;
-    animation-iteration-count: infinite;
-    animation-direction: alternate;
+  width: 100px;
+  height: 5px;
+  border-radius: 10px;
+  display: block;
+  background-color: var(--main-color);
+  animation-name: line;
+  animation-timing-function: linear;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
 }
 
 .title p {
-    margin-top: 20px;
-    font-size: 17px;
-    line-height: 1.5;
+  margin-top: 20px;
+  font-size: 17px;
+  line-height: 1.5;
 }
-
-
-
-
