@@ -29,6 +29,7 @@ body:has(#Change:checked) {
 
 body {
   font-family: "Sora", sans-serif;
+  position: relative;
 }
 
 section {

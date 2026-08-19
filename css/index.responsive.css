@@ -223,10 +223,6 @@
     margin: auto;
     display: block;
   }
-
-  .arrow i {
-    bottom: 40px;
-  }
 }
 
 @media (min-width: 371px) and (max-width: 1300px) {

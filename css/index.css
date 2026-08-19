@@ -346,6 +346,10 @@ header .text h4 {
 }
 
 /* Trainers Section */
+#Trainers {
+  overflow: hidden;
+}
+
 #Trainers .content {
   margin-top: 40px;
   display: flex;
@@ -399,12 +403,11 @@ header .text h4 {
   justify-content: center;
   column-gap: 5px;
   position: relative;
-  left: 50%;
-  transform: translateX(-30%);
+  transform: translateX(20%);
 }
 
 #Trainers .content .box .item .rate .stars,
-    #Trainers .content .box .item .rate .full-stars {
+#Trainers .content .box .item .rate .full-stars {
   display: flex;
   border-radius: 10px;
   overflow: hidden;
@@ -412,7 +415,6 @@ header .text h4 {
   position: absolute;
   top: 0;
   left: 0;
-  /* transform: translateX(-50%); */
 }
 
 #Trainers .content .box .item .rate .stars::before {
@@ -441,67 +443,169 @@ header .text h4 {
   opacity: 0;
 }
 
-#Trainers .content .box:nth-of-type(1) .item:hover .rate .full-stars i:nth-of-type(1) {
-  transition-delay: .2s;
+#Trainers
+  .content
+  .box:nth-of-type(1)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(1) {
+  transition-delay: 0.2s;
   opacity: 1;
 }
 
-#Trainers .content .box:nth-of-type(1) .item:hover .rate .full-stars i:nth-of-type(2) {
-  transition-delay: .4s;
+#Trainers
+  .content
+  .box:nth-of-type(1)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(2) {
+  transition-delay: 0.4s;
   opacity: 1;
 }
 
-#Trainers .content .box:nth-of-type(1) .item:hover .rate .full-stars i:nth-of-type(3) {
-  transition-delay: .6s;
+#Trainers
+  .content
+  .box:nth-of-type(1)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(3) {
+  transition-delay: 0.6s;
   opacity: 1;
 }
 
-#Trainers .content .box:nth-of-type(2) .item:hover .rate .full-stars i:nth-of-type(1) {
-  transition-delay: .2s;
+#Trainers
+  .content
+  .box:nth-of-type(2)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(1) {
+  transition-delay: 0.2s;
   opacity: 1;
 }
 
-#Trainers .content .box:nth-of-type(2) .item:hover .rate .full-stars i:nth-of-type(2) {
-  transition-delay: .4s;
+#Trainers
+  .content
+  .box:nth-of-type(2)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(2) {
+  transition-delay: 0.4s;
   opacity: 1;
 }
 
-#Trainers .content .box:nth-of-type(2) .item:hover .rate .full-stars i:nth-of-type(3) {
-  transition-delay: .6s;
+#Trainers
+  .content
+  .box:nth-of-type(2)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(3) {
+  transition-delay: 0.6s;
   opacity: 1;
 }
 
-#Trainers .content .box:nth-of-type(2) .item:hover .rate .full-stars i:nth-of-type(4) {
-  transition-delay: .8s;
+#Trainers
+  .content
+  .box:nth-of-type(2)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(4) {
+  transition-delay: 0.8s;
   opacity: 1;
 }
 
-#Trainers .content .box:nth-of-type(3) .item:hover .rate .full-stars i:nth-of-type(1),
-#Trainers .content .box:nth-of-type(4) .item:hover .rate .full-stars i:nth-of-type(1) {
-  transition-delay: .2s;
+#Trainers
+  .content
+  .box:nth-of-type(3)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(1),
+#Trainers
+  .content
+  .box:nth-of-type(4)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(1) {
+  transition-delay: 0.2s;
   opacity: 1;
 }
 
-#Trainers .content .box:nth-of-type(3) .item:hover .rate .full-stars i:nth-of-type(2),
-#Trainers .content .box:nth-of-type(4) .item:hover .rate .full-stars i:nth-of-type(2) {
-  transition-delay: .4s;
+#Trainers
+  .content
+  .box:nth-of-type(3)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(2),
+#Trainers
+  .content
+  .box:nth-of-type(4)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(2) {
+  transition-delay: 0.4s;
   opacity: 1;
 }
 
-#Trainers .content .box:nth-of-type(3) .item:hover .rate .full-stars i:nth-of-type(3),
-#Trainers .content .box:nth-of-type(4) .item:hover .rate .full-stars i:nth-of-type(3) {
-  transition-delay: .6s;
+#Trainers
+  .content
+  .box:nth-of-type(3)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(3),
+#Trainers
+  .content
+  .box:nth-of-type(4)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(3) {
+  transition-delay: 0.6s;
   opacity: 1;
 }
 
-#Trainers .content .box:nth-of-type(3) .item:hover .rate .full-stars i:nth-of-type(4),
-#Trainers .content .box:nth-of-type(4) .item:hover .rate .full-stars i:nth-of-type(4) {
-  transition-delay: .8s;
+#Trainers
+  .content
+  .box:nth-of-type(3)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(4),
+#Trainers
+  .content
+  .box:nth-of-type(4)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(4) {
+  transition-delay: 0.8s;
   opacity: 1;
 }
 
-#Trainers .content .box:nth-of-type(3) .item:hover .rate .full-stars i:nth-of-type(5),
-#Trainers .content .box:nth-of-type(4) .item:hover .rate .full-stars i:nth-of-type(5) {
+#Trainers
+  .content
+  .box:nth-of-type(3)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(5),
+#Trainers
+  .content
+  .box:nth-of-type(4)
+  .item:hover
+  .rate
+  .full-stars
+  i:nth-of-type(5) {
   transition-delay: 1s;
   opacity: 1;
 }
@@ -846,15 +950,16 @@ footer p span {
 
 /* Arrow */
 .arrow i {
-  position: fixed;
-  bottom: 45px;
+  bottom: 30px;
   right: 20px;
+  position: absolute;
+  z-index: 2;
   color: var(--main-color);
   background-color: transparent;
   width: 50px;
   height: 50px;
   border-radius: 50%;
-  font-size: 25px;
+  font-size: 20px;
   border: 1px solid var(--main-color);
   display: flex;
   justify-content: center;
