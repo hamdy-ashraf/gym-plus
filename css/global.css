@@ -29,7 +29,6 @@ body:has(#Change:checked) {
 
 body {
   font-family: "Sora", sans-serif;
-  position: relative;
 }
 
 section {
@@ -56,6 +55,7 @@ header input {
 
 .container {
   width: 85%;
+  max-width: 1350px;
   margin: auto;
 }
 

@@ -107,12 +107,9 @@
     width: 25%;
   }
 
-  #Classes .content {
-    row-gap: 100px;
-  }
-
   #Classes .content .box {
     width: 100%;
+    margin-bottom: 50px;
   }
 
   #Classes .content .box .item {
@@ -272,13 +269,9 @@
     transform: translate(-50%, 50%);
   }
 
-  #Trainers .content .box {
-    width: 50%;
-  }
-
   #Trainers .content .box .item {
-    width: initial;
-    margin-inline: 20px;
+    width: 280px;
+    margin-inline: auto;
   }
 
   #Trainers .content .box .item .image img {
@@ -321,7 +314,7 @@
   }
 
   #Services .content .box .item {
-    height: 250px;
+    height: auto;
   }
 
   #Classes .content .box {
@@ -337,8 +330,12 @@
     transform: translate(-50%, 0);
   }
 
+   #Trainers .content .box {
+    width: 50%;
+  }
+
   #Trainers .content .box .item {
-    width: 350px;
+    width: 300px;
     margin: auto;
   }
 
@@ -409,6 +406,11 @@
     background-position: initial;
   }
 
+  header nav .links input:checked ~ .burger ~ ul {
+    height: 376px;
+    padding-block: 20px;
+  }
+
   header nav .nav-inner {
     width: 90%;
     margin: auto;
@@ -426,10 +428,14 @@
     z-index: 2;
     background-color: transparent;
     width: 90%;
-    row-gap: 0;
     padding-block: 0;
     margin-top: 0;
     overflow: initial;
+    height: initial !important;
+  }
+
+  header nav .links ul li {
+    padding: 0;
   }
 
   header nav .links .burger {
